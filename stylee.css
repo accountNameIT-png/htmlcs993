@@ -1,0 +1,51 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 80vw;
+    max-width: 400px;
+}
+
+h1 {
+    color: #e94d74;
+}
+
+p {
+    color: #666;
+}
+
+.message {
+    /* Hide the message by default */
+    display: none; 
+}
+
+#surpriseButton {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#surpriseButton:hover {
+    background-color: #45a049;
+}
+
+/* Class to show the message when activated by JS */
+.visible {
+    display: block;
+}
